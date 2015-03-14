@@ -1,0 +1,15 @@
+Long URL for Safari is Safari Extension to automatically translate short URLs (bit.ly, tinyurl.com, etc.) to reveal and link directly to the target page.  You can use a tooltip to reveal details about the target page and automatically replace the link, completely bypassing the URL shortening service.
+
+[Install the Extennsion](https://github.com/quanterium/longurlforsafari/blob/master/release/LongURL%20for%20Safari.safariextz?raw=true)
+
+![Example](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/tooltip_example.png)
+
+For use information, see the [Preferences] page. For a list of sites on which the extension is disabled, see BlockedSites.
+
+This extension uses the [LongURL.org](http://longurl.org/) API to perform the lookup, thus it supports all [Shortening Services] supported by LongURL. It is based on !TiTi's [Greasemonkey script](http://userscripts.org/scripts/show/52584) and [Google Chrome extension](https://chrome.google.com/extensions/detail/oldnehmjgfcannmkgkojafngdkhfkdpd).
+
+The icon for this extension is based on an icon from the [Nuvola](http://www.icon-king.com/projects/nuvola/) icon set and is licensed under version 2.1 of the GNU LGPL.
+
+For the history of the extension, see VersionHistory.
+
+![http://mac.softpedia.com/progClean/Long-URL-for-Safari-Clean-80287.html](http://longurlforsafari.googlecode.com/svn/wiki/softpedia_free_award_f.gif)
