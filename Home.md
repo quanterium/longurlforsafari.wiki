@@ -12,4 +12,4 @@ The icon for this extension is based on an icon from the [Nuvola](http://www.ico
 
 For the history of the extension, see VersionHistory.
 
-![http://mac.softpedia.com/progClean/Long-URL-for-Safari-Clean-80287.html](http://longurlforsafari.googlecode.com/svn/wiki/softpedia_free_award_f.gif)
+![http://mac.softpedia.com/progClean/Long-URL-for-Safari-Clean-80287.html](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/softpedia_free_award_f.gif)
