@@ -1,6 +1,6 @@
 # Introduction
 
-LongURL.org supports virtually all URL shortening services. There is a [http://longurl.org/services list of known supported services] on their web site. However, there are additional services noticed by the extension's developers that work but are not included on that list. Support for these additional services is built into the extension directly.
+LongURL.org supports virtually all URL shortening services. There is a [list of known supported services](http://longurl.org/services) on their web site. However, there are additional services noticed by the extension's developers that work but are not included on that list. Support for these additional services is built into the extension directly.
 
 
 # Details
