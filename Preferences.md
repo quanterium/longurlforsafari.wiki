@@ -1,9 +1,9 @@
-= Introduction =
+# Introduction
 
 This page details the options available in the extension's Preferences panel.
 
 
-= Details =
+# Details
 
 ![Preferences panel](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/preferences.png)
 
