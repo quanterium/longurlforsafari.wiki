@@ -4,12 +4,12 @@ Long URL for Safari is Safari Extension to automatically translate short URLs (b
 
 ![Example](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/tooltip_example.png)
 
-For use information, see the [Preferences] page. For a list of sites on which the extension is disabled, see BlockedSites.
+For use information, see the [[Preferences]] page. For a list of sites on which the extension is disabled, see BlockedSites.
 
-This extension uses the [LongURL.org](http://longurl.org/) API to perform the lookup, thus it supports all [Shortening Services] supported by LongURL. It is based on !TiTi's [Greasemonkey script](http://userscripts.org/scripts/show/52584) and [Google Chrome extension](https://chrome.google.com/extensions/detail/oldnehmjgfcannmkgkojafngdkhfkdpd).
+This extension uses the [LongURL.org](http://longurl.org/) API to perform the lookup, thus it supports all [[Shortening Services]] supported by LongURL. It is based on !TiTi's [Greasemonkey script](http://userscripts.org/scripts/show/52584) and [Google Chrome extension](https://chrome.google.com/extensions/detail/oldnehmjgfcannmkgkojafngdkhfkdpd).
 
 The icon for this extension is based on an icon from the [Nuvola](http://www.icon-king.com/projects/nuvola/) icon set and is licensed under version 2.1 of the GNU LGPL.
 
-For the history of the extension, see VersionHistory.
+For the history of the extension, see [[Version History]].
 
 ![http://mac.softpedia.com/progClean/Long-URL-for-Safari-Clean-80287.html](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/softpedia_free_award_f.gif)
