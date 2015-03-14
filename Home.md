@@ -4,7 +4,7 @@ Long URL for Safari is Safari Extension to automatically translate short URLs (b
 
 ![Example](https://raw.githubusercontent.com/quanterium/longurlforsafari/master/wiki/tooltip_example.png)
 
-For use information, see the [[Preferences]] page. For a list of sites on which the extension is disabled, see BlockedSites.
+For use information, see the [[Preferences]] page. For a list of sites on which the extension is disabled, see [[Blocked Sites]].
 
 This extension uses the [LongURL.org](http://longurl.org/) API to perform the lookup, thus it supports all [[Shortening Services]] supported by LongURL. It is based on !TiTi's [Greasemonkey script](http://userscripts.org/scripts/show/52584) and [Google Chrome extension](https://chrome.google.com/extensions/detail/oldnehmjgfcannmkgkojafngdkhfkdpd).
 
