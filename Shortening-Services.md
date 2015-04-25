@@ -194,6 +194,7 @@ When Safari starts, the extension retrieves the current list of supported servic
  * un.cr
  * urbns.pn
  * url4t.com
+ * v.iew.im
  * veh.cl
  * virg.co
  * vosd.org
