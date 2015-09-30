@@ -209,4 +209,4 @@ When Safari starts, the extension retrieves the current list of supported servic
  * yowz.at
  * zite.to
 
-If you find a shortening service that doesn't work with the extension, our first suggestion is to notify LongURL.org so that the service can be added and will then be supported by the extension automatically. You can also create and Issue in the issue tracker to have it added to the extension directly.
+If you find a shortening service that doesn't work with the extension, our first suggestion is to notify LongURL.org so that the service can be added and will then be supported by the extension automatically. You can also create an issue in the issue tracker to have it added to the extension directly.
