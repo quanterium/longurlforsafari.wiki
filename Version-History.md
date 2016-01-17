@@ -5,6 +5,9 @@ This page provides a release history for the extension.
 
 # Safari Extension History
 
+**1.4.1**: January 16, 2016
+ * Update signature to use updated Apple Developer certificates
+
 **1.4**: March 14, 2015
  * Migration from Google Code to GitHub
 
