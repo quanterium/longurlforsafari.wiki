@@ -5,6 +5,9 @@ This page provides a release history for the extension.
 
 # Safari Extension History
 
+**2.0**: July 31, 2016
+ * Rework extension to translate short URLs on its own rather than depending on LongURL.org, which appears to have gone offline
+
 **1.4.1**: January 16, 2016
  * Update signature to use updated Apple Developer certificates
 
