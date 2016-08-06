@@ -5,6 +5,10 @@ This page provides a release history for the extension.
 
 # Safari Extension History
 
+**2.1**: August 5, 2016
+ * Add option to disable automatic short URL expansion
+ * Add context (right-click) menu option to expand any link
+
 **2.0**: July 31, 2016
  * Rework extension to translate short URLs on its own rather than depending on LongURL.org, which appears to have gone offline
 

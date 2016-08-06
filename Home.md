@@ -1,4 +1,4 @@
-Long URL for Safari is Safari Extension to automatically translate short URLs (bit.ly, tinyurl.com, etc.) to reveal and link directly to the target page.  You can use a tooltip to reveal details about the target page and automatically replace the link, completely bypassing the URL shortening service.
+Long URL for Safari is Safari Extension to automatically translate short URLs (bit.ly, tinyurl.com, etc.) to reveal and link directly to the target page.  You can use a tooltip to reveal details about the target page and automatically replace the link, completely bypassing the URL shortening service.  In addition to automatically expanding URLs from known URL shortening services, any URL can be expanded by right-clicking on it and selecting "Expand URL".
 
 [Install the Extension](https://github.com/quanterium/longurlforsafari/blob/master/release/LongURL%20for%20Safari.safariextz?raw=true)
 
