@@ -158,6 +158,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * flpbd.it
  * flq.us
  * fly2.ws
+ * flyt.it
  * fon.gs
  * freak.to
  * frypi.cc
