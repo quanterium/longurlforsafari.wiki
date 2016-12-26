@@ -5,6 +5,9 @@ This page provides a release history for the extension.
 
 # Safari Extension History
 
+**2.2**: December 25, 2016
+ * Add function to check for unsafe URLs
+
 **2.1**: August 5, 2016
  * Add option to disable automatic short URL expansion
  * Add context (right-click) menu option to expand any link
