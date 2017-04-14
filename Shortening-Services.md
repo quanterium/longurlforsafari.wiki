@@ -291,6 +291,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * nydn.us
  * nyr.kr
  * nyti.ms
+ * nzh.nu
  * o-x.fr
  * oc1.us
  * ofa.bo
@@ -316,6 +317,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * owl.li
  * p2.to
  * path.to
+ * paxex.me
  * pep.si
  * ping.fm
  * pitch.pe
@@ -473,6 +475,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * u.mavrev.com
  * u.nu
  * u76.org
+ * uafly.co
  * ub0.cc
  * ulu.lu
  * un.cr
