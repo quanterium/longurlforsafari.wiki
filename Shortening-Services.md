@@ -291,6 +291,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * nydn.us
  * nyr.kr
  * nyti.ms
+ * nzh.nu
  * o-x.fr
  * oc1.us
  * ofa.bo
