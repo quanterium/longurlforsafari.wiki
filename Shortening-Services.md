@@ -448,6 +448,7 @@ If you come across a domain being used for short URLs that isn't on this list, o
  * gqm.ag
  * gr.pn
  * grab.by
+ * grc.sc
  * grdns.co
  * grindr.me
  * grnol.co
